@@ -7,70 +7,70 @@ const bank = [
     "source": "Olson ch. 12 · Reading Review Sheet 4",
     "entries": [
       {
-        "prompt": "Two parents consistently enforce the same bedtime. One hears a child's reason for asking about a later time and adjusts the rule on game nights. The other regards even asking as defiance. What distinguishes the approaches?",
+        "prompt": "Two parents are warm and involved. One hears a child's objection to a screen limit, adjusts it for a school project, then enforces the revised limit. The other hears the same objection and usually drops the limit to end the argument. Which comparison is best supported?",
         "options": [
-          "Permissive versus authoritarian control",
-          "Democratic versus authoritarian control",
-          "Democratic versus rejecting parenting",
-          "Democratic versus permissive control"
+          "The first is democratic and the second permissive. Both show support, but follow-through differs",
+          "Both are permissive because neither treats the initial rule as final",
+          "The first is permissive and the second democratic. Both listen, but the second allows more choice",
+          "Both are democratic because they involve the child in deciding whether the limit applies"
         ],
-        "answer": 1,
-        "explanation": "Both exercise control. Democratic parenting allows reasoned discussion and changes within clear limits. Strong enforcement alone does not make a parent authoritarian."
+        "answer": 0,
+        "explanation": "Discussion and justified flexibility are compatible with democratic parenting when clear limits are still enforced. Routine yielding distinguishes the second parent."
       },
       {
-        "prompt": "Two caregivers show little warmth. One imposes a strict routine without much involvement. The other rarely monitors the child and lets rules disappear unless inconvenience arises. Which pair best fits the course's Couple and Family Map?",
+        "prompt": "Two parents seldom show interest in their children's activities. One closely enforces rules about where the child may go but offers little guidance or affection. The other hardly monitors whereabouts and intervenes only when personally inconvenienced. Which feature separates the two styles in the course's model?",
         "options": [
-          "Uninvolved, then rejecting",
-          "Rejecting, then permissive",
-          "Authoritarian, then permissive",
-          "Rejecting, then uninvolved"
+          "Their low support makes both rejecting. Rule enforcement changes intensity within the same category",
+          "The first fits uninvolved because discipline substitutes for attention. The second fits permissive because the child has discretion",
+          "Both have low support. The first fits lower-flexibility rejecting and the second higher-flexibility uninvolved",
+          "The first fits authoritarian and the second uninvolved. Any clearly enforced rule supplies the cohesion associated with authoritarian parenting"
+        ],
+        "answer": 2,
+        "explanation": "The course's rejecting and uninvolved styles both sit on the lower-cohesion side. The first is more structured or rigid, while the second is more flexible or chaotic."
+      },
+      {
+        "prompt": "A child increasingly protests when a parent gives directions. An observer finds that stricter directions predict protest. Which additional observation most specifically supports the textbook's claim of bidirectional influence?",
+        "options": [
+          "Directions from the same parent produce different reactions in siblings with different temperaments",
+          "More protest predicts an increase in that parent's strictness at the next observation",
+          "Earlier protest and later strictness are higher in families with a history of conflict than in other families",
+          "The same pattern of strict directions predicting protest is found at the next observation"
+        ],
+        "answer": 1,
+        "explanation": "The existing evidence concerns parent-to-child influence. A child's earlier behavior predicting a change in that parent's later behavior adds evidence for the reverse path. The other observations do not isolate that path."
+      },
+      {
+        "prompt": "Starting homework makes a parent's reminders stop, and starting becomes more frequent. Protesting an unwanted chore makes the adult remove the chore, and protesting also becomes more frequent. Which answer includes every correct classification?",
+        "options": [
+          "The increase in starting homework is negative reinforcement.",
+          "The increase in protesting is negative reinforcement.",
+          "Removing the chore shows negative punishment of protesting.",
+          "A and B"
         ],
         "answer": 3,
-        "explanation": "Both patterns have low cohesion. The first has lower flexibility because rules stay rigid. The second has higher flexibility, approaching chaos when limits are absent."
+        "explanation": "Both behaviors increase after something unwanted is removed. Negative punishment would involve removing something and observing a decrease in the preceding behavior."
       },
       {
-        "prompt": "A parent stops giving repeated reminders as soon as their child starts the dishes. Over time, the child starts the dishes earlier to stop the reminders. Which learning mechanism increased the child's behavior?",
+        "prompt": "One couple with an infant alternates night care because both agree it matches their work hours. Another alternates an identical number of nights but disagrees about how care should be divided. Which conclusion is most consistent with the textbook's survey evidence?",
         "options": [
-          "Negative reinforcement",
-          "Positive reinforcement",
-          "Extinction",
-          "Negative punishment"
+          "The couples cannot differ on the parenting indicator because both allocate the same number of nights",
+          "The couple that agrees is an example of stronger parental control, which is the outcome compared in the survey",
+          "They have the same split but differ in agreement, which the survey associates with happiness",
+          "The survey establishes that the equal split itself improves marital satisfaction for both couples"
+        ],
+        "answer": 2,
+        "explanation": "The reported contrast concerns agreement over raising children and sharing responsibilities. Equal hours do not establish agreement, and the survey does not isolate a causal effect of equal division."
+      },
+      {
+        "prompt": "A previously workable division of chores breaks down after a birth. One parent has less predictable paid work and the other is managing appointments and night care. Both are committed to the infant. What does a transition-to-parenthood analysis add?",
+        "options": [
+          "The transition makes earlier role expectations and time allocations worth renegotiating even when commitment stays strong",
+          "If the parents keep the old arrangement and each improves time management, their prior expectations still fit the new situation",
+          "Because both parents are committed, the changing workload is a parenting-style issue rather than a couple adjustment",
+          "An equitable plan primarily requires matching the number of tasks, regardless of their timing or demands"
         ],
         "answer": 0,
-        "explanation": "The behavior increased after removal of a stimulus the child wanted to stop. Punishment would decrease behavior. Positive reinforcement would add a consequence."
-      },
-      {
-        "prompt": "A survey reported in the parenting chapter compares happier and less happy married couples. The happier group reports more agreement about sharing childcare. Which inference is strongest?",
-        "options": [
-          "Agreement on sharing childcare is associated with marital happiness in the survey",
-          "Marital happiness guarantees agreement on roles before the first child arrives",
-          "Sharing childcare equally was shown to cause marital happiness",
-          "Agreement was classified as parental control, which explains children's later behavior"
-        ],
-        "answer": 0,
-        "explanation": "The survey reports a difference in agreement, not a causal test of equal division. An arrangement may be agreed on without each parent doing exactly half."
-      },
-      {
-        "prompt": "After becoming parents, two spouses report less spontaneous time together but more conflict about uninterrupted sleep and who handles appointments. Which response best addresses the transition described in the reading?",
-        "options": [
-          "Keep prior roles intact until the stress of infancy has completely passed",
-          "Discuss expectations, redistribute unfamiliar responsibilities, and make time for the couple deliberately",
-          "Set aside relationship discussion and focus first on whether both parents love the child",
-          "Set identical work and care hours without discussing which tasks are falling through"
-        ],
-        "answer": 1,
-        "explanation": "The transition reorganizes roles and time across the whole family. Making expectations explicit and planning for care addresses the mechanism in the scenario."
-      },
-      {
-        "prompt": "A child ignores a first request, so a parent begins making requests more forcefully. The child then ignores the parent until a request sounds urgent. Which detail establishes bidirectionality?",
-        "options": [
-          "The child's response changes the parent's behavior, which then changes the child's response",
-          "The parent's behavior reliably precedes the child's behavior",
-          "The family could use consistent praise to teach earlier compliance",
-          "The child responds differently to different tones of voice"
-        ],
-        "answer": 0,
-        "explanation": "A one-way analysis stops at the parent's influence. A bidirectional analysis includes the way the child's behavior also shapes what the parent does next."
+        "explanation": "The transition changes the distribution, schedule, and intensity of work across the family. Commitment and an equal task count alone say little about whether responsibilities are sustainable."
       }
     ]
   },
@@ -80,70 +80,81 @@ const bank = [
     "source": "Olson ch. 14 · Reading Review Sheet 4",
     "entries": [
       {
-        "prompt": "Both families lose a month's income and can draw on the same amount of savings. One treats using savings as reasonable. The other views it as proof of long-term failure and experiences more distress. What differs most directly in ABC-X?",
+        "prompt": "Two families face an identical rent increase and can use the same emergency grants. One expects accepting the grant to discredit them with relatives and refuses it. Which distinction does ABC-X make?",
         "options": [
-          "B, the financial resources available",
-          "C, the family's definition of the event",
-          "A, the stressor",
-          "X, as the independent cause of the appraisal"
+          "The grant is B only if the family thinks it is useful. The refusal belongs in X because it changes cash flow",
+          "The grant is an available B resource. The meaning of accepting it belongs to C",
+          "The grant remains outside B until accepted. C describes only how the family rates the rent increase itself",
+          "The grant counts as C because it is not used. The rent increase and anticipated judgment jointly count as X"
         ],
         "answer": 1,
-        "explanation": "The appraisal differs despite similar events and resources. Distress is part of the response the model seeks to explain, rather than the independent cause specified by the question."
+        "explanation": "B describes resources available to manage a demand. C captures the family's interpretation of the situation, including what using a resource would mean. An available resource may go unused for that reason."
       },
       {
-        "prompt": "A family recruits meal help for a week after an accident. Months later, it settles into new roles that let it function effectively again. How does the chapter's idea of a new normal apply?",
+        "prompt": "A layoff disrupts a family's operation. Friends provide meals during the first week. Ten months later, income is still lower, but new work and caregiving roles let the household function about as well as before. Which outcome most precisely describes the ten-month picture?",
         "options": [
-          "Immediate help is coping. Durable, effective reorganization can represent recovery",
-          "Effective recovery requires the family to restore its exact pre-accident roles",
-          "Both responses are crises because both were prompted by the accident",
-          "The help establishes recovery immediately. New roles show the family never adapted"
+          "Effective adaptation can represent resilience even with different roles and lower income",
+          "The stable arrangement is still coping because the original income has not returned",
+          "The family remains in crisis because a stressor or its material effects can still be observed",
+          "The new roles indicate maladaptation because they differ from the pre-layoff arrangement"
         ],
         "answer": 0,
-        "explanation": "Short-term help manages immediate demands. Recovery from a major crisis can involve a different sustainable way of functioning."
+        "explanation": "The first week's support addresses a short-term demand. The ten-month pattern shows enduring reorganization and effective functioning. Recovery does not require reversing the original event or restoring identical resources."
       },
       {
-        "prompt": "A family member with advanced dementia is physically present but no longer participates in familiar relationships as before. Relatives also disagree about whether that person still makes household decisions. Which distinction fits?",
+        "prompt": "After a stroke, a relative remains physically present but can no longer participate in familiar conversations. Relatives agree about who now manages household decisions, although they still grieve the loss of companionship. Which interpretation fits?",
         "options": [
-          "Both are boundary ambiguity because loss requires physical absence",
-          "The changed presence illustrates boundary ambiguity. The decision-making uncertainty illustrates ambiguous loss",
-          "Both are ambiguous loss because roles and presence are always the same issue",
-          "The changed psychological presence illustrates ambiguous loss. The decision-making uncertainty illustrates boundary ambiguity"
+          "Boundary ambiguity without ambiguous loss, because the relative still lives at home.",
+          "Both forms of ambiguity, because changed companionship necessarily makes household roles uncertain.",
+          "Neither form of ambiguity, because knowing who manages the household resolves uncertainty about the loss.",
+          "None of the above"
         ],
         "answer": 3,
-        "explanation": "Ambiguous loss concerns uncertain physical or psychological presence. Boundary ambiguity concerns who belongs in a role and what that role entails."
+        "explanation": "Ambiguous loss is supported because physical presence can coexist with diminished psychological presence. Boundary ambiguity is not established because household roles are clear. A through C all miss that combination."
       },
       {
-        "prompt": "After a pay cut, a spouse becomes irritable at home. Their partner assumes the irritability reveals dissatisfaction with the marriage. Which improvement best matches the reading's discussion of couple stress?",
+        "prompt": "A loved one is missing. Two siblings agree the absence is painful but disagree about whether that person still counts as part of the household when making long-term plans. Which observation would most directly reduce boundary ambiguity while leaving ambiguous loss in place?",
         "options": [
-          "Delay discussing the financial strain until both partners agree who was emotionally responsible",
-          "Name the outside stressor and work together on responses the couple can control",
-          "Use the discussion only to decide which partner has the better coping style",
-          "Treat the partner's first interpretation as evidence about the cause of the pay cut"
+          "Learn the person's whereabouts but postpone discussing how to redistribute household roles",
+          "Increase support from friends without revisiting how the person figures in household decisions",
+          "Get better at discussing grief without reaching any shared assumptions about membership or roles",
+          "Agree on provisional household roles without learning the person's whereabouts"
+        ],
+        "answer": 3,
+        "explanation": "Clarifying roles can reduce boundary ambiguity before the underlying uncertainty of the loss is resolved. Knowing the person's whereabouts would instead address the uncertainty behind the loss more directly."
+      },
+      {
+        "prompt": "After an identical factory closure, families with comparable social support report different levels of disruption. The families who view the closure as temporary report less disruption. Which answer includes every claim that follows from ABC-X?",
+        "options": [
+          "The closure belongs to A, even if families experience different outcomes.",
+          "Comparable support rules out appraisal as an explanation for the difference.",
+          "Lower reported disruption means the closure belongs in B for that family.",
+          "A and B"
+        ],
+        "answer": 0,
+        "explanation": "A is the precipitating demand, so the same closure can belong to A for every family. Similar resources do not rule out differences in C, which is how each family appraises the event. Therefore A is the only supported statement."
+      },
+      {
+        "prompt": "A caregiver intends to teach independence and repeatedly leaves a young child unsupervised in a setting with foreseeable danger. Another caregiver briefly loses sight of an older child in a supervised setting. What comparison best follows from the reading's definition of neglect?",
+        "options": [
+          "The first requires evidence that the caregiver intended harm. The second depends on the danger created by losing sight",
+          "The first omission creates serious risk. Comparable risk is not established in the second",
+          "Both can qualify whenever a caregiver departs from normal supervision, even if the settings pose different levels of danger",
+          "The repeated pattern distinguishes the two. A single lapse cannot qualify as neglect, whatever risk it creates"
         ],
         "answer": 1,
-        "explanation": "Stress originating outside the relationship can spill into it. Communication and teamwork help partners identify and respond to the source rather than misattributing it."
+        "explanation": "The pertinent distinction is the seriousness of the risk created by a failure to act. The caregiver's stated motive does not remove the risk, and a documented injury is not required."
       },
       {
-        "prompt": "A caregiver repeatedly leaves a child without necessary supervision, creating a serious risk even though there is no documented injury. Which classification most directly applies?",
+        "prompt": "In an observational study, adults exposed to maltreatment earlier in life have higher rates of depression on average. Among those adults, people who had stable support from another adult report fewer difficulties. Which conclusion is most defensible?",
         "options": [
-          "Boundary ambiguity about who belongs in the family",
-          "A routine discipline issue until injury is documented",
-          "Neglect through a harmful or threatening omission",
-          "Physical abuse through an act of commission"
+          "The smaller difference among supported adults means earlier maltreatment was not associated with risk in this study",
+          "Stable support demonstrably erases the earlier risk because supported adults report fewer difficulties",
+          "The associations suggest increased risk and a possible protective role for support, with varied individual outcomes",
+          "An association with depression establishes that the same causal pathway applies to everyone who experienced maltreatment"
         ],
         "answer": 2,
-        "explanation": "The reading's definition includes a failure to act that creates serious harm or a threat of harm. Documented physical injury is not required for that distinction."
-      },
-      {
-        "prompt": "Two siblings who experienced maltreatment have different later outcomes. One had dependable support from a nurturing adult for several years. What interpretation best reflects the reading?",
-        "options": [
-          "Different outcomes imply the earlier maltreatment did not affect either child",
-          "Support establishes that the first sibling will have no lasting difficulties",
-          "Long-term consequences depend on the original event alone, rather than later relationships",
-          "Support can be protective, and earlier abuse increases risks without making later outcomes inevitable"
-        ],
-        "answer": 3,
-        "explanation": "The reading treats consequences as increased risks. Supportive relationships can help people recover, while individual outcomes still vary."
+        "explanation": "An increased group-level risk permits varied outcomes. A protective association is compatible with resilience, but observational comparisons do not establish that support eliminates risk or isolates one causal effect."
       }
     ]
   },
@@ -153,70 +164,81 @@ const bank = [
     "source": "Olson ch. 8 · Reading Review Sheet 4",
     "entries": [
       {
-        "prompt": "Someone uses part of a bonus to help a relative who previously provided care. A friend gives to a stranger with no expectation of reciprocity. What is the best comparison?",
+        "prompt": "A couple keeps separate discretionary accounts by mutual agreement. One spouse takes on a loan that could affect shared rent and deliberately obscures it, even though their arrangement requires disclosure of debts. Which conclusion best distinguishes autonomy from financial infidelity?",
         "options": [
-          "Both are individualistic because both people chose how to spend their own money",
-          "Only the first is prosocial because reciprocity makes spending helpful",
-          "Only the second is prosocial because shared obligation disqualifies the first",
-          "Both can be prosocial spending. The first also illustrates reciprocal support in a collective worldview"
-        ],
-        "answer": 3,
-        "explanation": "Prosocial spending benefits someone else. The collective worldview also helps explain why the first person prioritizes a reciprocal support network."
-      },
-      {
-        "prompt": "Two spouses openly differ over how much to spend. One subsequently uses a hidden account for routine purchases despite their agreement to disclose debts and accounts. Which change is most important for identifying financial infidelity?",
-        "options": [
-          "The purchases now involve a lender rather than only take-home pay",
-          "The difference in preferences is now accompanied by concealment that breaches a shared expectation",
-          "The amount spent might be affordable, so the problem shifts away from trust",
-          "The spending moved from a fixed category to a variable category"
+          "The loan counts only if the household is later unable to pay rent",
+          "Separate accounts can be consistent with the agreement. Concealing the shared-risk debt breaches it",
+          "A debt inside a separate account remains private regardless of what the couple agreed to disclose",
+          "Financial infidelity follows from using separate accounts even when all required debts are disclosed"
         ],
         "answer": 1,
-        "explanation": "Financial infidelity centers on secrecy or deception within the relationship. A visible disagreement or the size of a purchase does not determine the classification."
+        "explanation": "The diagnostic feature is deception about an obligation covered by the agreement. Separate accounts or affordable debt can coexist with honest disclosure."
       },
       {
-        "prompt": "A household receives more income after a raise but still argues because one spouse treats savings as security and the other treats spending as a way to enjoy life. Which prediction is most justified by the chapter?",
+        "prompt": "An adult gives $300 to a cousin who helped pay last year's rent. Another adult donates $300 to a stranger. A third adds $300 to funds reserved for their own household. Which interpretation is most precise?",
         "options": [
-          "Once the raise covers current essentials, differences in spending values have no separate effect",
-          "A collective worldview must account for the disagreement because one spouse values spending",
-          "The raise can ease material strain without resolving disagreement about the meaning and use of money",
-          "A financial disagreement after a raise establishes financial infidelity even if both report every purchase"
-        ],
-        "answer": 2,
-        "explanation": "Money carries different meanings. Increasing resources can reduce some stress while leaving values, habits, or communication patterns unresolved."
-      },
-      {
-        "prompt": "A parent considers paid work that provides additional wages. It would also bring childcare and transportation costs. What comparison best applies the chapter's discussion of working outside the home?",
-        "options": [
-          "Compare the additional take-home earnings with expenses incurred to take the job",
-          "Use the gross salary alone because household services are not part of the employment decision",
-          "Compare gross wages with the household's entire current budget before considering new costs",
-          "Count recurring childcare costs only if they exceed the worker's hourly wage"
+          "The gifts can both be prosocial. The first also reflects collective reciprocity, while the third shows individualistic preparation",
+          "The first is individualistic preparation because it repays an obligation, and the third is collective because it benefits more than one person",
+          "Both gifts demonstrate collective reciprocity equally, even without a continuing relationship or prior help",
+          "Only the gift to a stranger is prosocial. Help given to a relative only demonstrates a collective worldview"
         ],
         "answer": 0,
-        "explanation": "A family's actual economic gain depends on added earnings after deductions and the added costs of earning them."
+        "explanation": "Prosocial spending describes a benefit to others. The collective framing adds a support network and reciprocal obligations. Reserving funds for one's own household illustrates the contrasting approach."
       },
       {
-        "prompt": "A recession study finds that areas with more unemployment and foreclosures had larger fertility declines. What conclusion most closely matches the chapter?",
+        "prompt": "The amount of a surprise bill, its due date, and the couple's savings stay the same. A conversation reduces blame and lets the couple agree on a plan. Which change is supported by the chapter's discussion of financial stress?",
         "options": [
-          "Unemployment must have increased fertility in low-income areas because paid work fell",
-          "Foreclosures alone caused the decline in every household studied",
-          "Economic insecurity and declining fertility were associated, while the finding does not establish one mechanism",
-          "The decline shows that most pregnancies in distressed areas ended because of the recession"
+          "The bill becomes less of a demand because both partners agree to pay it.",
+          "The couple must have acquired additional financial resources, since felt strain dropped.",
+          "Communication can buffer relationship strain without changing the bill or savings.",
+          "None of the above"
         ],
         "answer": 2,
-        "explanation": "The reading presents an aggregate pattern and considers possible explanations. It does not identify a single causal mechanism from that pattern."
+        "explanation": "The communication changes how the couple handles the same financial challenge. The bill does not decrease and the scenario specifies that savings are unchanged."
       },
       {
-        "prompt": "A household keeps a record of spending but has no shared decision about how much should go toward emergencies, debt, and other priorities. What would turn the record into a budget in the course's sense?",
+        "prompt": "A second job adds $1,400 a month in gross pay and $1,120 in take-home pay. Childcare would rise by $700, commuting by $150, and meal costs by $90. Which amount represents the direct monthly cash gain under those assumptions?",
         "options": [
-          "Record purchases in more categories without allocating resources beforehand",
-          "Classify every necessary expense as fixed and every optional expense as variable",
-          "Use expected income and costs to agree in advance how resources will serve specific goals",
-          "Wait for spending to reveal the household's goals before discussing future amounts"
+          "$270",
+          "$180",
+          "$420",
+          "$460"
+        ],
+        "answer": 1,
+        "explanation": "Start with $1,120 after payroll deductions. Subtract every added cost of taking the job: $700, $150, and $90. The $460 option subtracts those costs from gross pay."
+      },
+      {
+        "prompt": "A household pays an unchanged monthly mortgage, an optional subscription that costs the same every month, and grocery bills that vary. Which answer includes every accurate budgeting classification?",
+        "options": [
+          "The mortgage and subscription are fixed under the current arrangements.",
+          "Groceries are essential here, but their monthly amount is variable.",
+          "Canceling the subscription would prove its monthly amount was variable while the existing plan stayed in place.",
+          "A and B"
+        ],
+        "answer": 3,
+        "explanation": "Fixed and variable describe how amounts behave under existing arrangements. A cost can be fixed and optional, or variable and essential. Canceling an expense changes the arrangement."
+      },
+      {
+        "prompt": "Fertility fell more in areas with greater job loss and foreclosures during a recession. Which conclusion is warranted by that area-level pattern alone?",
+        "options": [
+          "It identifies which individual households postponed a birth.",
+          "It distinguishes postponed plans from other mechanisms among the households affected.",
+          "It identifies foreclosures as the cause of the entire local decline, independent of job loss.",
+          "None of the above"
+        ],
+        "answer": 3,
+        "explanation": "The evidence links area-level economic distress to lower fertility. It does not identify individual plans, isolate how fertility changed for each household, or establish one economic measure as the cause."
+      },
+      {
+        "prompt": "A family keeps careful records, saves toward a home, and uses some discretionary money to help a neighbor. A pay cut pushes its budget into deficit. Which response best combines the reading's distinction between goals, spending, and budgeting?",
+        "options": [
+          "Use the spending record to set next month's allocations at their historical levels and project the same date for the home goal",
+          "Protect the original savings contribution first because it is a recurring commitment and use the remainder for ordinary expenses",
+          "Reallocate expected take-home pay after essentials, revisiting the timing and amount of both goals",
+          "Keep both targets and use the budget primarily to track whether covering the gap with borrowing changes the month-end balance"
         ],
         "answer": 2,
-        "explanation": "A record describes what happened. A budget plans how expected resources will be used to meet obligations and financial goals."
+        "explanation": "Goals describe what the family wants its resources to accomplish. A budget makes tradeoffs explicit when expected resources change. Prosocial spending can remain an intentional goal."
       }
     ]
   }
@@ -238,6 +260,7 @@ function element(tag, text, className) {
   return node;
 }
 
+const optionText = (index, choice) => `${"ABCD"[index]}. ${choice}`;
 const items = [];
 let graded = false;
 for (const group of bank) {
@@ -259,7 +282,7 @@ for (const group of bank) {
       input.type = "radio";
       input.name = `question-${number}`;
       input.value = String(index);
-      const caption = element("span", choice);
+      const caption = element("span", optionText(index, choice));
       label.append(input, caption);
       field.append(label);
       return { input, label, caption };
@@ -274,6 +297,7 @@ for (const group of bank) {
 }
 
 const chosen = item => item.options.findIndex(option => option.input.checked);
+progress.textContent = `0 of ${items.length} answered`;
 
 exam.addEventListener("change", () => {
   if (graded) return;
@@ -344,7 +368,8 @@ exam.addEventListener("reset", event => {
       input.disabled = false;
       input.checked = false;
       label.classList.remove("correct", "wrong");
-      caption.replaceChildren(document.createTextNode(item.entry.options[Number(input.value)]));
+      const index = Number(input.value);
+      caption.replaceChildren(document.createTextNode(optionText(index, item.entry.options[index])));
     }
     item.feedback.replaceChildren();
     item.feedback.hidden = true;
