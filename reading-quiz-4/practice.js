@@ -197,15 +197,15 @@ const bank = [
         "explanation": "The communication changes how the couple handles the same financial challenge. The bill does not decrease and the scenario specifies that savings are unchanged."
       },
       {
-        "prompt": "A second job adds $1,400 a month in gross pay and $1,120 in take-home pay. Childcare would rise by $700, commuting by $150, and meal costs by $90. Which amount represents the direct monthly cash gain under those assumptions?",
+        "prompt": "A parent is considering an evening job. The family's existing daycare fee and monthly transit pass would stay the same. The job would require paying for additional after-hours care. Which expense distinction matters when deciding whether the job improves the household budget?",
         "options": [
-          "$270",
-          "$180",
-          "$420",
-          "$460"
+          "Count the existing daycare fee along with after-hours care, because both make it possible to hold the job.",
+          "Count the after-hours care as a cost of taking the job, since the family would pay for it only if the parent accepts.",
+          "Count the existing transit pass as a work expense, but exclude after-hours care because it belongs in the family budget.",
+          "Treat every childcare charge as a cost the family already carries, since it pays for daycare now."
         ],
         "answer": 1,
-        "explanation": "Start with $1,120 after payroll deductions. Subtract every added cost of taking the job: $700, $150, and $90. The $460 option subtracts those costs from gross pay."
+        "explanation": "Compare the added take-home pay with costs that change because of the job. The existing daycare fee and transit pass still matter to the overall budget, but the after-hours care is the only expense here that changes if the parent accepts."
       },
       {
         "prompt": "A household pays an unchanged monthly mortgage, an optional subscription that costs the same every month, and grocery bills that vary. Which answer includes every accurate budgeting classification?",
