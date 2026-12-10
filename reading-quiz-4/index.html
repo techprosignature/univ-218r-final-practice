@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Reading Quiz 4 Practice | UNIV 218R</title>
+  <link rel="stylesheet" href="practice.css">
+  <script src="practice.js" defer></script>
+</head>
+<body>
+<main>
+  <nav aria-label="Practice exams"><a href="../">← Final practice</a></nav>
+  <header>
+    <h1>Reading Quiz 4 Practice</h1>
+    <p>18 questions on parenthood, family stress, and family finances.</p>
+    <p>Choose the best answer for each question. Explanations appear after submission.</p>
+  </header>
+  <form id="exam" novalidate>
+    <div id="questions"></div>
+    <div class="actions">
+      <p id="progress" aria-live="polite">0 of 18 answered</p>
+      <button id="submit" type="submit">Submit practice exam</button>
+      <button id="retake" type="reset" hidden>Retake exam</button>
+    </div>
+    <p id="notice" role="status"></p>
+  </form>
+  <section id="results" hidden aria-labelledby="score">
+    <h2 id="score" tabindex="-1"></h2>
+    <ul id="breakdown"></ul>
+    <p><a id="review" href="#question-1">Review answers</a></p>
+  </section>
+  <noscript><p>Enable JavaScript in your browser to take the practice exam.</p></noscript>
+</main>
+</body>
+</html>
